@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b1120;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+header {
+    margin-bottom: 40px;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 32px;
+}
+
+header p {
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+.status {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #172033;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #26354d;
+}
+
+.card h3 {
+    color: #94a3b8;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 25px;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+.card p {
+    font-size: 25px;
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* NEW CLOCK CSS - इथून पुढे */
+
+.clock {
+    text-align: right;
+    margin-bottom: 20px;
+}
+.status + .status {
+    margin-top: 20px;
+}
+
+.history {
+    margin-top: 35px;
+    background: #172033;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #26354d;
+}
+
+.history h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #26354d;
+}
+
+th {
+    color: #38bdf8;
+}
+
+td {
+    color: #cbd5e1;
+}
+
+.success {
+    color: #22c55e;
+}
+
+.pending {
+    color: #facc15;
+}
+
+.history {
+    margin-top: 35px;
+    background: #172033;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #26354d;
+}
+
+.history h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #26354d;
+}
+
+th {
+    color: #38bdf8;
+}
+
+td {
+    color: #cbd5e1;
+}
+
+.success {
+    color: #22c55e;
+}
+
+.pending {
+    color: #facc15;
+}
+
+.activity {
+    padding: 18px;
+    margin-bottom: 12px;
+    background: #0b1120;
+    border: 1px solid #26354d;
+    border-radius: 8px;
+}
+
+.activity p {
+    color: #e2e8f0;
+    font-size: 15px;
+}
+
+.activity span {
+    display: block;
+    color: #38bdf8;
+    font-size: 12px;
+    margin-top: 8px;
+}
